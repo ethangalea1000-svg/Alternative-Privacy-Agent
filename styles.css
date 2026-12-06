@@ -33,3 +33,5 @@
 
 /* Suggestion de pseudonyme dans la fenêtre alias */
 .suggest-button{margin-top:8px}
+
+.primary-button:active:not(:disabled),.secondary-button:active:not(:disabled),.icon-button:active:not(:disabled),.nav-link:active{transform:scale(.97);transition-duration:.06s}
